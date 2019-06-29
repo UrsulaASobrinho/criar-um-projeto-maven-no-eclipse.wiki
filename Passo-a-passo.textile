@@ -1,0 +1,48 @@
+Eclipse Mars.2 (4.5.2)
+JavaSE 1.8
+Maven 3.3.9
+
+
+No Eclipse escolha a  opção  File/New/Project/Maven/maven project.
+Na janela New Maven Project, marque a opção Create a simple projecte. Vá para Na próxima janela  clique em Next e adicione informações sobre o projeto e clique em Concluir 
+
+Exemplo:
+
+Group Id : providerhost.teste
+Arttifact Id: mavem-proect
+Name : Mavem Project
+
+
+Abra o arquivo pom.xml
+Digite depois  de <pre><code>
+<name>Maven Project</name> 
+</code></pre> 
+
+<pre><code><build> <plugins> <plugin> <groupId>org.apache.maven.plugins</groupId> <artifactId>maven-compiler-plugin</artifactId> <version>3.6.0</version> <configuration> <source>1.8</source> <target>1.8</target> </configuration> </plugin> </plugins> </build> <dependencies> <dependency> <groupId>junit</groupId> <artifactId>junit</artifactId> <version>4.12</version> </dependency> </dependencies></code></pre>
+
+Após as alterações no arquivo pom.xml, atualize o projeto. Para atualizar o projeto maven, clique com o botão direito em maven-project / Maven / Update Project. 
+
+Agora
+Crie um pacote, nomeado como com.providerhost.exemplo.maven, na src/main/javapasta.
+E dentro do pacote Agora crie uma classe HelloMaven.java e escreva o seguinte código nela. 
+<pre><code>package com.providerhost.exemplo.maven;
+
+
+import org.junit.Assert;
+
+import org.junit.Test;
+
+public class HelloMaven {
+	@Test
+	public void test() {
+		Assert.assertEquals("Hello Maven", new String("Hello Maven"));
+	}
+}</code></pre>
+
+
+Agora é só Executar seu primeiro projeto maven. Clique com o botão direito em HelloMaven.java/ Run as/ JUnit Test. 
+
+
+Erros possíveis
+Verifique se já fez a atualização
+Clique com o botão direito em maven-project / Maven / Update Project. 
